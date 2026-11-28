@@ -22,10 +22,6 @@ I often see engineers describing their sophisticated AI workflows: dozens of ski
 
 I think this approach is already outdated.
 
-![An engineer poking coding robots with a stick at their desks](/images/stop-prompting-ai-build-the-factory/poking-ai-with-a-stick.jpg)
-
-*Manually directing agents one task at a time: the workflow I think we should leave behind.*
-
 We should move beyond prompt engineering. Moreover, I think we should move beyond loop engineering as well. Engineers shouldn't spend their time figuring out how to tell AI what to do at every step.
 
 My experiments with software factories suggest that today's AI is already capable of handling most routine software engineering tasks autonomously, without a human reviewing every result.
@@ -93,6 +89,10 @@ Of course, this is still the direction I'm exploring through my software factory
 But I think this is where software engineering is heading in the very near future.
 
 If you're still manually prompting agents, invoking dozens of skills, and moving tasks between SDLC stages yourself, you're probably automating at the wrong level.
+
+![An engineer poking coding robots with a stick at their desks](/images/stop-prompting-ai-build-the-factory/poking-ai-with-a-stick.jpg)
+
+*Manually directing agents one task at a time: the workflow I think we should leave behind.*
 
 We should be looking at the whole system from a bird's-eye view.
 
