@@ -22,7 +22,7 @@ I often see engineers describing their sophisticated AI workflows: dozens of ski
 
 I think this approach is already outdated.
 
-We should move beyond prompt engineering. Moreover, I think we should move beyond loop engineering as well. Engineers shouldn't spend their time figuring out how to tell AI what to do at every step.
+We should **move beyond prompt engineering.** Moreover, I think we should **move beyond loop engineering as well.** Perhaps we should move beyond graph engineering too, although I'm less sure about that, since my software factory is itself an implementation of an agentic graph. Engineers shouldn't spend their time figuring out how to tell AI what to do at every step.
 
 My experiments with software factories suggest that today's AI is already capable of handling most routine software engineering tasks autonomously, without a human reviewing every result.
 
@@ -34,7 +34,7 @@ Of course, I'm not talking about giving an AI agent unrestricted access to a cod
 
 Once such a factory is configured, evaluated, and proven reliable enough, we should let it work. Periodically re-evaluate the system, improve its safeguards, but stop supervising every individual task.
 
-And most importantly, stop reading AI-generated code.
+And most importantly, **stop reading AI-generated code.**
 
 ## Architecture is the boundary
 
@@ -44,7 +44,7 @@ I think architecture should be the main constraint on an autonomous software fac
 
 AI is far more flexible and creative in how it structures software than humans are. It can generate millions of possible approaches and operate across them simultaneously within its context. It can even create and modify a codebase that it can continue to understand and operate, while the same codebase may quickly become incomprehensible to the humans responsible for maintaining it.
 
-That is why architecture must be the primary boundary for AI.
+That is why **architecture must be the primary boundary for AI.**
 
 Architecture is not only a diagram of components and dependencies. It must define the limits within which the factory is allowed to operate. We need to specify what components the application consists of, how those components may interact, and what structural constraints the code must satisfy: maximum file size, class size, and function size; limits on the number of files in a directory; limits on directory nesting; and any other rules necessary to keep the system understandable.
 
@@ -52,15 +52,15 @@ Architecture is not only a diagram of components and dependencies. It must defin
 
 *Architecture defines the boundary inside which the factory may operate autonomously.*
 
-The purpose of these constraints is not to limit AI's creativity for its own sake. It is to preserve human comprehensibility of the code AI produces. The factory may be able to work with a highly complex structure, but humans must still be able to understand, review, evolve, and take responsibility for the system.
+The purpose of these constraints is not to limit AI's creativity for its own sake. It is to **preserve human comprehensibility of the code AI produces.** The factory may be able to work with a highly complex structure, but humans must still be able to understand, review, evolve, and take responsibility for the system.
 
-There is another architectural requirement that matters most when the system fails: the code must remain understandable under pressure. When the system goes down at 2 a.m., an engineer should be able to step in and, within a reasonable amount of time, determine where the failure occurred without having previously read the code. The architecture must make the system's boundaries, dependencies, and failure paths clear enough that an engineer can quickly locate the breakage and begin restoring service.
+There is another architectural requirement that matters most when the system fails: **the code must remain understandable under pressure.** When the system goes down at 2 a.m., an engineer should be able to step in and, within a reasonable amount of time, determine where the failure occurred without having previously read the code. The architecture must make the system's boundaries, dependencies, and failure paths clear enough that an engineer can quickly locate the breakage and begin restoring service.
 
 ![An engineer running toward a flashing red alarm on the factory conveyor](/images/stop-prompting-ai-build-the-factory/alarm-at-2am.jpg)
 
 *When the system fails at 2 a.m., the architecture should make the failure path easy to trace.*
 
-We define the architecture, establish its boundaries, and specify what AI is allowed to change. Within those boundaries, the factory should operate completely autonomously.
+We define the architecture, establish its boundaries, and specify what AI is allowed to change. **Within those boundaries, the factory should operate completely autonomously.**
 
 If a new feature fits the existing architecture, there is nothing for a human engineer to do. Let the factory implement it.
 
@@ -68,7 +68,7 @@ But what happens when a feature requires changing the architecture itself?
 
 This is where the human engineer comes in.
 
-Ideally, the software factory should recognize when a task cannot be completed within the existing architectural boundaries and automatically escalate it to a human.
+Ideally, the software factory should **recognize when a task cannot be completed within the existing architectural boundaries and automatically escalate it to a human.**
 
 The engineer then reviews the request and makes a decision.
 
@@ -80,7 +80,7 @@ If the feature genuinely requires architectural changes, we revise the architect
 
 If the feature actually fits the existing architecture, we explain how it should be implemented within those constraints and return it to the factory.
 
-That's the human role I envision: maintaining and evolving the architecture rather than supervising implementation.
+That's the human role I envision: **maintaining and evolving the architecture rather than supervising implementation.**
 
 ## Stop poking AI with a stick
 
@@ -96,4 +96,4 @@ If you're still manually prompting agents, invoking dozens of skills, and moving
 
 We should be looking at the whole system from a bird's-eye view.
 
-Stop poking AI with a stick every time you need a new feature. Build the factory, define its boundaries, and let it do the work.
+Stop poking AI with a stick every time you need a new feature. **Build the factory, define its boundaries, and let it do the work.**
